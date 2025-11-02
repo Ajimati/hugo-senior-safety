@@ -1,0 +1,7 @@
+baseURL = "https://example.org/"
+languageCode = "en"
+title = "Senior Scam Prevention"
+
+[params]
+  faceseekRef = "YOURCODE"
+  description = "Short, plain steps for checking a photo someone sent you."
